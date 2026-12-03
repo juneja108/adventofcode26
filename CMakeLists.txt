@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 3.28)
+project(adventofcode26)
+
+set(CMAKE_CXX_STANDARD 14)
+
+add_executable(adventofcode26_day1
+        1/main.cpp)
+add_executable(adventofcode26_day2
+        2/main.cpp)
