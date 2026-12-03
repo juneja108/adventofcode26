@@ -7,3 +7,5 @@ add_executable(adventofcode26_day1
         1/main.cpp)
 add_executable(adventofcode26_day2
         2/main.cpp)
+add_executable(adventofcode26_day2_part2
+        2/part2.cpp)

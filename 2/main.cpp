@@ -7,6 +7,7 @@ int main() {
     std::ifstream data("data.txt"); 
     std::string input; 
     std::getline(data, input); 
+    data.close(); 
 
     // array representing the colours of the way points
     char wayPoints[] = {'r', 'o', 'y', 'g', 'b', 'v'}; 
