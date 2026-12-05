@@ -9,3 +9,5 @@ add_executable(adventofcode26_day2
         2/main.cpp)
 add_executable(adventofcode26_day2_part2
         2/part2.cpp)
+add_executable(adventofcode26_day3
+        3/main.cpp)
