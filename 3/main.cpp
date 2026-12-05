@@ -63,12 +63,13 @@ int main() {
                     j++;
                 }
 
-                // check if distance exists 
-                // and the rows with the bottom two trees are in the bounds of the vector
-                // and column j is in the bounds of the grid
+                // for all of the found distances
                 for (int distance : distances) { 
                     int j = distance + i; 
 
+                    // check if distance exists 
+                    // and the rows with the bottom two trees are in the bounds of the vector
+                    // and column j is in the bounds of the grid
                     if (distance && rowIndex + distance < grid.size() && j < grid.size()) { 
                         char pointC = grid[rowIndex + distance][i]; 
                         char pointD = grid[rowIndex + distance][j]; 
